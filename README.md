@@ -4,12 +4,12 @@ Master of Information Technology graduate (UNSW Sydney, 2026), focused on **LLM 
 
 ### Skills
 
-**Languages:** Python, TypeScript / JavaScript, Java, Rust, SQL  
-**AI / ML:** LLM prompt engineering, multi-agent systems (LangGraph), RAG (ChromaDB), MCP, recommender systems, PyTorch, scikit-learn  
-**Backend:** FastAPI (REST, WebSocket), PostgreSQL, Redis, SQL Server (relational modelling), Rust concurrency (threads, `Arc`/`Mutex`/`Condvar`, channels)  
-**Frontend & apps:** React, TypeScript, WeChat Mini Programs and Cloud Functions, HTML / CSS / jQuery, Java Swing, Android  
-**Testing & DevOps:** pytest, Vitest, GitHub Actions CI, Docker, Docker Compose, Git  
-**Other tools:** Unreal Engine 5, Figma, Pixso
+**Languages:** Python, Java, Rust, SQL (T-SQL), JavaScript  
+**AI / ML:** LLM prompt engineering, structured output, multi-model LLM APIs (OpenAI, Gemini, Groq), recommender systems, PyTorch, torchvision, pandas, NumPy, scikit-learn  
+**Backend & systems:** SQL Server, Rust concurrency (threads, `Arc`/`Mutex`/`Condvar`, channels), Java Swing / RMI / Socket / JDBC  
+**Apps & web:** WeChat Mini Programs and Cloud Development, HTML / CSS / JavaScript / jQuery, Android (SQLite)  
+**Testing & tools:** pytest, GitHub Actions, Git, Docker, Jira  
+**Design & games:** Figma, Pixso, Unreal Engine 5 (Blueprints)
 
 ### Featured projects
 
