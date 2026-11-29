@@ -4,17 +4,18 @@ Master of Information Technology graduate (UNSW Sydney, 2026), focused on **LLM 
 
 ### Skills
 
-**Languages:** Python, Java, JavaScript, Rust, SQL  
-**AI / ML:** LLM prompt engineering, multi-agent systems (LangGraph), recommender systems, PyTorch, scikit-learn  
-**Apps:** WeChat Mini Programs and Cloud Functions, HTML / CSS / jQuery, Java Swing, Android  
-**Databases:** SQL Server, relational modelling  
-**Tools:** Git, Unreal Engine 5, Figma, Pixso
+**Languages:** Python, TypeScript / JavaScript, Java, Rust, SQL  
+**AI / ML:** LLM prompt engineering, multi-agent systems (LangGraph), RAG (ChromaDB), MCP, recommender systems, PyTorch, scikit-learn  
+**Backend:** FastAPI (REST, WebSocket), PostgreSQL, Redis, SQL Server (relational modelling), Rust concurrency (threads, `Arc`/`Mutex`/`Condvar`, channels)  
+**Frontend & apps:** React, TypeScript, WeChat Mini Programs and Cloud Functions, HTML / CSS / jQuery, Java Swing, Android  
+**Testing & DevOps:** pytest, Vitest, GitHub Actions CI, Docker, Docker Compose, Git  
+**Other tools:** Unreal Engine 5, Figma, Pixso
 
 ### Featured projects
 
 | Project | What I did | Stack |
 |---|---|---|
-| [**MediChain**](https://github.com/421D/medichain-multi-agent): multi-agent LLM system for clinical diagnostic reasoning | Designed all six agent prompts, including the structured Critic ⇄ Diagnostician debate. Top-1 accuracy 100% on 7 ground-truth cases | LangGraph, FastAPI, RAG, MCP, React |
+| [**MediChain**](https://github.com/421D/medichain-multi-agent): multi-agent LLM system for clinical diagnostic reasoning | Designed all six agent prompts, including the structured Critic ⇄ Diagnostician debate; wrote the 212-test backend suite that runs in CI | LangGraph, FastAPI, RAG, MCP, React, pytest |
 | [**Fashion Recommender**](https://github.com/421D/fashion-recommender-cold-start): hybrid recommender on 8.5M Amazon reviews | Built the knowledge-based module for brand-new users and cut its batch runtime from 13.2 hours to about 15 seconds | Python, pandas, scikit-learn |
 
 ### All projects by area
