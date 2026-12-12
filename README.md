@@ -1,4 +1,4 @@
-## Hi, I'm Danni Cai 👋
+## Hi, I'm Dannie👋
 
 Aspiring **AI product manager** with a Master of Information Technology (UNSW Sydney, 2026) and a development background.
 I work where product and LLMs meet: scoping what the model should do, designing and testing the prompts, and checking the results against real cases.
