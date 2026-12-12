@@ -18,9 +18,12 @@ My rule of thumb: let the model handle recognition and summaries, and leave calc
 
 | Project | What I did | Stack |
 |---|---|---|
-| [**MediChain**](https://github.com/421D/medichain-multi-agent): multi-agent LLM system for clinical diagnostic reasoning | Project coordinator for a team of six over three sprints: task allocation, weekly progress tracking and client reviews. Designed all six agent prompts, including the structured Critic ⇄ Diagnostician debate, and wrote the 212-test backend suite that runs in CI | LangGraph, FastAPI, RAG, MCP, React, pytest |
-| [**LegalGuard**](https://github.com/421D/product-prototype-projects/tree/main/legal-aid-platform-prototype): accessibility-first consumer legal aid platform prototype | Designed the accessibility mode (high contrast, screen reader and keyboard support), home page, login and OTP recovery, community forum and news list | Pixso, Figma |
-| [**Fashion Recommender**](https://github.com/421D/fashion-recommender-cold-start): hybrid recommender on 8.5M Amazon reviews | Built the knowledge-based module for brand-new users and cut its batch runtime from 13.2 hours to about 15 seconds | Python, pandas, scikit-learn |
+| **RetailSync Hub** (Sydney product-assistant internship) | Visited 4 stores and spoke with the owner, managers and staff; consolidated 3 customer-confirmed needs. Delivered a PRD, user stories and acceptance criteria, POS field mapping and 3 core prototypes. Proposed keeping inventory calculations rule-based and limiting AI to daily summaries. | Product discovery, PRD, prototyping, AI scope decisions |
+| [**MediChain**](https://github.com/421D/medichain-multi-agent): multi-agent LLM system for clinical diagnostic reasoning | Project lead for a team of six over three sprints: task allocation, weekly progress tracking and client reviews. Designed all six agent prompts, including the structured Critic ⇄ Diagnostician debate. Defined 15 end-to-end acceptance scenarios; the first 7 passed in 54–93 seconds, within the 180-second target. Separately wrote 212 backend tests for CI and flagged model over-agreement during testing. | LangGraph, FastAPI, RAG, MCP, React, pytest |
+| [**LegalGuard**](https://github.com/421D/product-prototype-projects/tree/main/legal-aid-platform-prototype): accessibility-first consumer legal aid platform prototype | Designed five high-fidelity areas: accessibility mode, home page, login and OTP recovery, community forum, and news list. Contributed 4–5 interviews to a 20-person team study and independently delivered a competitor usability audit with 14 findings and 7 redesign sketches. | Pixso, Figma |
+| [**Fashion Recommender**](https://github.com/421D/fashion-recommender-cold-start): hybrid recommender on 8.5M Amazon reviews | Built the knowledge-based cold-start module for new users. A naive run was estimated at 13.2 hours; batching about 60 preference combinations took about 15 seconds without candidate-pool evaluation. The final candidate-pool evaluation for 27,573 users took 5.19 minutes. | Python, pandas, scikit-learn |
+
+*Stack lists technologies used across each project; the contribution column describes my work.*
 
 ### All projects by area
 
@@ -28,7 +31,7 @@ My rule of thumb: let the model handle recognition and summaries, and leave calc
 |---|---|---|
 | Product prototypes | [product-prototype-projects](https://github.com/421D/product-prototype-projects) | Accessibility-first consumer legal aid platform |
 | AI & machine learning | [ai-ml-projects](https://github.com/421D/ai-ml-projects) | MediChain, fashion recommender, fashion image classification, aerial scene classification |
-| Backend & databases | [backend-database-projects](https://github.com/421D/backend-database-projects) | RSheet concurrent spreadsheet engine (Rust), a SQL Server sales database |
+| Backend & databases | [backend-database-projects](https://github.com/421D/backend-database-projects) | RSheet implementation overview (README only; source code not included), SQL Server sales database |
 | Full-stack & front-end | [fullstack-frontend-projects](https://github.com/421D/fullstack-frontend-projects) | Two WeChat Mini Programs (one with a serverless cloud backend), Java hotel management system, Android app, a tea shop website |
 | Games & interactive | [game-interactive-projects](https://github.com/421D/game-interactive-projects) | Playable UE5 underground station level |
 
